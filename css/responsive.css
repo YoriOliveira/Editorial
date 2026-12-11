@@ -1,0 +1,15 @@
+
+@media(max-width:900px){
+  .stage{padding:16px 12px}.stage-note{display:none}.book-wrap{height:min(72vh,650px)}
+  .book{width:100%;height:100%}.topbar{height:60px}.reader-shell{grid-template-rows:60px 1fr 68px}
+}
+@media(max-width:600px){
+  body{overflow:hidden}.issue-label{font-size:7px;gap:5px}.brand{font-size:22px}
+  .stage{padding:8px 5px 12px}.book-wrap{height:min(72vh,620px);width:100%}
+  .toolbar{padding:0 14px}.control-button{width:34px;height:34px}.page-caption{display:none}
+  .page-content{padding:25px 24px 28px}.display-title{font-size:30px}.section-title{font-size:23px}
+  .folio{left:24px}.folio-right{left:auto;right:24px}
+  .cover-brand{font-size:48px}.cover-title{font-size:36px;left:24px;bottom:95px}
+  .cover-meta{left:24px}.cover-page .page-content{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

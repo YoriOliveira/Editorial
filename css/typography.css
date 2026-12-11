@@ -1,0 +1,2 @@
+.brand,.cover-title,.display-title,.section-title,.quote-text,.contents-title{font-family:var(--font-display);text-transform:uppercase}
+.eyebrow,.kicker,.folio,.meta,.issue-label,.page-caption,.stage-note,.panel-foot{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.12em}

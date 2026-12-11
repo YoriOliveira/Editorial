@@ -1,0 +1,6 @@
+:root{
+  --ink:#101a2b;--paper:#f2f0ed;--white:#fff;--muted:#77717a;--line:#d9d3d8;
+  --red:#e6223a;--wine:#690722;--plum:#621d43;--mauve:#644765;--slate:#374365;--navy:#062a48;--deep:#03213d;
+  --stage:#d7d9df;--font-body:"DM Sans",Arial,sans-serif;--font-display:"Oswald",Impact,sans-serif;--font-mono:"DM Mono",monospace;
+  --book-width:460px;--book-height:620px;
+}
